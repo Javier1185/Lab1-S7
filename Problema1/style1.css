@@ -1,0 +1,78 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #3170dd);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor general */
+.container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    text-align: center;
+    width: 300px;
+}
+
+/* Título */
+h2 {
+    margin-bottom: 20px;
+    color: #1e3c72;
+}
+
+/* Input */
+input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* Botón */
+button {
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Hover */
+button:hover {
+    opacity: 0.9;
+}
+
+/* Resultado */
+.resultado {
+    margin-top: 15px;
+    color: #2a5298;
+    font-weight: bold;
+}
+
+/* Error */
+.error {
+    margin-top: 15px;
+    color: #d32f2f;
+    font-weight: bold;
+}
+
+/* Botón volver */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 15px;
+    background: #1e3c72;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
